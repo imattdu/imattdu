@@ -1,7 +1,7 @@
 ### Matt Du
 
 构建安静、耐用、经得起日常使用的软件、工具与界面。<br>
-Software engineer, interface craft & tool builder · China (UTC+8)
+Software engineer, interface craft & tool builder
 
 [imattdu.com](https://imattdu.com) · [getsubpass.com](https://getsubpass.com) · [Writing](https://imattdu.com/writing) · [Email](mailto:imattdu@gmail.com)
 
